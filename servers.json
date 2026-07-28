@@ -3,5 +3,10 @@
     "title": "Test",
     "ip": "37.23.166.119",
     "port": 28015
+  },
+  {
+    "title": "Moya",
+    "ip": "localhost",
+    "port": 28015
   }
 ]
